@@ -1,6 +1,6 @@
 Welcome to the affirmation.io wiki!
 
 
-[Introduction](https://github.com/alonzoalden/affirmation.io/wiki/Introduction)
+[Introduction](https://github.com/HRR20-Lotus/affirmation.io/wiki/Introduction)
 
-[API Reference](https://github.com/alonzoalden/affirmation.io/wiki/API-Reference)
+[API Reference](https://github.com/HRR20-Lotus/affirmation.io/wiki/API-Reference)
