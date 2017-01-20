@@ -3,3 +3,5 @@ Whether you want to learn to code, you are learning to code, you are on the job 
 [Introduction](https://github.com/HRR20-Lotus/affirmation.io/wiki/Introduction)
 
 [API Reference](https://github.com/HRR20-Lotus/affirmation.io/wiki/API-Reference)
+
+[Database Schemas](https://github.com/HRR20-Lotus/affirmation.io/wiki/Database-Schemas)
